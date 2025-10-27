@@ -10,11 +10,13 @@ namespace MyHealthcareApi.Data
         {
         }
 
+        // الجداول (DbSets)
         public DbSet<Doctor> Doctors { get; set; }
         public DbSet<Patient> Patients { get; set; }
         public DbSet<Pharmacy> Pharmacies { get; set; }
         public DbSet<Company> Companies { get; set; }
         public DbSet<Message> Messages { get; set; }
+        public DbSet<PharmacyResponse> PharmacyResponses { get; set; }
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -27,7 +29,7 @@ namespace MyHealthcareApi.Data
                 .HasForeignKey(d => d.AppUserId)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // علاقة الرسائل بالمستخدمين (تجنب مشكلة Multiple Cascade Paths)
+            // علاقة الرسائل بالمستخدمين (تجنب multiple cascade paths)
             builder.Entity<Message>()
                 .HasOne(m => m.Sender)
                 .WithMany()

@@ -34,10 +34,13 @@ D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Identity.Client.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
@@ -67,6 +70,7 @@ D:\final project\HINN\HINN\bin\Debug\net8.0\System.Configuration.ConfigurationMa
 D:\final project\HINN\HINN\bin\Debug\net8.0\System.Drawing.Common.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\System.Memory.Data.dll
+D:\final project\HINN\HINN\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\System.Runtime.Caching.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
 D:\final project\HINN\HINN\bin\Debug\net8.0\System.Security.Permissions.dll
@@ -143,6 +147,7 @@ D:\final project\HINN\HINN\obj\Debug\net8.0\HINN.AssemblyInfo.cs
 D:\final project\HINN\HINN\obj\Debug\net8.0\HINN.csproj.CoreCompileInputs.cache
 D:\final project\HINN\HINN\obj\Debug\net8.0\HINN.MvcApplicationPartsAssemblyInfo.cs
 D:\final project\HINN\HINN\obj\Debug\net8.0\HINN.MvcApplicationPartsAssemblyInfo.cache
+D:\final project\HINN\HINN\obj\Debug\net8.0\HINN.sourcelink.json
 D:\final project\HINN\HINN\obj\Debug\net8.0\rjimswa.dswa.cache.json
 D:\final project\HINN\HINN\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 D:\final project\HINN\HINN\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
